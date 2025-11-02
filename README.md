@@ -70,11 +70,11 @@ All directly inside your Anki cards!
     
 3. **Import the Deck**
    - Click the **three dots (⋮)** in the top-right corner → **Import**
-   (/images/3dots.jpg)
+   ![Alt text](/images/3dots.jpg)
    - Choose **Deck Package (.apkg)** 
-   (/images/import1.jpg)
+   ![Alt text](/images/import1.jpg)
    - Select `N3 2000.apkg` from your Downloads folder → click **Import**
-    (/images/import2.jpg)
+    ![Alt text](/images/import2.jpg)
 4. **Done! 🎉**
    - You’ll now see **N3 2000** listed on your Anki home screen.
 
@@ -100,14 +100,19 @@ You’ll need to edit its **card template** to insert your **Google Gemini API k
 
 1. **Open Note Type Settings**
    - From the Anki home screen, click the **three dots (⋮)** in the upper right corner.
+     ![Alt text](/images/homepage.jpg)
+     ![Alt text](/images/3dots.jpg)
    - Select **Manage Note Types**.
+     ![Alt text](/images/managenotetype.jpg)
 
 2. **Edit the Custom Note Type**
    - Choose **`2000N3単語textbook`** → click **Edit Cards**.
+     ![Alt text](/images/edit.jpg)
    - The card editor will open.
 
 3. **Locate the Card Template**
    - In the editor, you’ll see **Card 1** and **Card 2**.
+     ![Alt text](/images/editback.jpg)
    - Select **Card 1**, then choose the **Back Template** tab (middle tab, next to “Styling / CSS”).
 
 4. **Insert Your API Key**
