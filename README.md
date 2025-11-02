@@ -66,13 +66,15 @@ All directly inside your Anki cards!
    Get `N3 2000.apkg`,`Japanese slangs` from the **[Releases](../../releases)** page or the **`assets/`** folder.
 
 2. **Open Anki**
-    
+    (/images/homepage.jpg)
     
 3. **Import the Deck**
-   - Click the **three dots (⋮)** in the top-right corner → **Import**  
-   - Choose **Deck Package (.apkg)**  
+   - Click the **three dots (⋮)** in the top-right corner → **Import**
+   (/images/3dots.jpg)
+   - Choose **Deck Package (.apkg)** 
+   (/images/import1.jpg)
    - Select `N3 2000.apkg` from your Downloads folder → click **Import**
-
+    (/images/import2.jpg)
 4. **Done! 🎉**
    - You’ll now see **N3 2000** listed on your Anki home screen.
 
