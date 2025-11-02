@@ -42,12 +42,10 @@ This repository provides **`N3 2000.apkg`** — a ready-to-import **JLPT N3-leve
 
 ### ✨ Key Features
 - **2000+ N3-level vocabulary cards**
-- **Kanji breakdowns** (onyomi / kunyomi / components)
+- **Kanji breakdowns** 
 - **Example sentences** and usage notes
 - **Placeholders** for:
-  - 🔊 Audio
   - 🤖 Gemini AI outputs (synonyms, slang, extra example sentences)
-- **Customizable card templates**
 
 ### 💬 Why Use This Deck?
 
