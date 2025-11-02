@@ -116,7 +116,7 @@ You’ll need to edit its **card template** to insert your **Google Gemini API k
    - Select **Card 1**, then choose the **Back Template** tab (middle tab, next to “Styling / CSS”).
 
 4. **Insert Your API Key**
-   - Find the following line in the template code:
+   - Find the following line in the template code (<!-- Gemini API Generation Section -->):
      ```js
      const apiKey = " PUT YOUR API KEY HERE ";
      ```
@@ -125,7 +125,8 @@ You’ll need to edit its **card template** to insert your **Google Gemini API k
      const apiKey = "AIza...YOUR_KEY_HERE...xyz";
      ```
    - 
-```<!-- Gemini API Generation Section -->
+``` 
+<!-- Gemini API Generation Section -->
 <hr>
 <div id="gemini-container" style="font-family: sans-serif; margin-top: 20px; text-align: left;">
     <h3 style="font-size: 18px; color: #333; border-bottom: 1px solid #ccc; padding-bottom: 5px;">AI-Generated Context</h3>
