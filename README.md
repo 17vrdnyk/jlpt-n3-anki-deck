@@ -83,10 +83,35 @@ All directly inside your Anki cards!
 ## 📦 Next Steps
 
 👉 [How to Enable the Gemini AI Integration](#-how-to-enable-the-gemini-ai-integration-insert-your-api-key)
+## 🚀 How to Get a Free Google Gemini API Key
 
+Here is a step-by-step guide to get your free API key from Google AI Studio.
+
+1.  **Go to Google AI Studio**
+    * Navigate to the official website:
+        ```
+        [https://aistudio.google.com](https://aistudio.google.com)
+        ```
+    * You will be prompted to sign in with your **personal Google account** (e.g., your @gmail.com account).
+
+2.  **Agree to the Terms**
+    * If it's your first time, read and agree to the Terms of Service to continue.
+
+3.  **Find the API Key Page**
+    * Once on the main dashboard, look for the **"Get API key"** option in the left-hand navigation menu and click it.
+
+4.  **Generate Your Key**
+    * On the API key page, click the button that says **"+ Create API key in new project"**.
+
+5.  **Copy Your Key**
+    * A new API key will be generated and will appear in a pop-up or in the list.
+    * Copy this long string of letters and numbers.
+
+> ### ⚠️ **IMPORTANT: Keep Your Key Secret!**
+>
+> * Treat your API key like a password.
+> * **DO NOT** paste the key directly into your code .
 ---
-
-*(More sections like API setup, troubleshooting, and license can follow below.)*
 
 # How to Enable the Gemini AI Integration (Insert Your API Key)
 
