@@ -66,7 +66,7 @@ All directly inside your Anki cards!
    Get `N3 2000.apkg`,`Japanese slangs` from the **[Releases](../../releases)** page or the **`assets/`** folder.
 
 2. **Open Anki**
-    (/images/homepage.jpg)
+    ![Alt text](/images/homepage.jpg)
     
 3. **Import the Deck**
    - Click the **three dots (⋮)** in the top-right corner → **Import**
