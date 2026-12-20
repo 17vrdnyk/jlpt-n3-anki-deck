@@ -1,4 +1,4 @@
-# jlpt-n3-anki-deck
+![JLPT N3](./assets/repo-cover.svg)
 
 # 🇯🇵 JLPT N3 Anki Deck + Gemini AI Integration
 
@@ -66,15 +66,15 @@ All directly inside your Anki cards!
    Get `N3 2000.apkg`,`Japanese slangs` from the **[Releases](../../releases)** page or the **`assets/`** folder.
 
 2. **Open Anki**
-    ![Alt text](/images/homepage.jpg)
+    ![Anki screen · homepage](./images/homepage.jpg)
     
 3. **Import the Deck**
    - Click the **three dots (⋮)** in the top-right corner → **Import**
-   ![Alt text](/images/3dots.jpg)
+   ![Anki screen · 3dots](./images/3dots.jpg)
    - Choose **Deck Package (.apkg)** 
-   ![Alt text](/images/import1.jpg)
+   ![Anki screen · import1](./images/import1.jpg)
    - Select `N3 2000.apkg` from your Downloads folder → click **Import**
-    ![Alt text](/images/import2.jpg)
+    ![Anki screen · import2](./images/import2.jpg)
 4. **Done! 🎉**
    - You’ll now see **N3 2000** listed on your Anki home screen.
 
@@ -125,19 +125,19 @@ You’ll need to edit its **card template** to insert your **Google Gemini API k
 
 1. **Open Note Type Settings**
    - From the Anki home screen, click the **three dots (⋮)** in the upper right corner.
-     ![Alt text](/images/homepage.jpg)
-     ![Alt text](/images/3dots.jpg)
+     ![Anki screen · homepage](./images/homepage.jpg)
+     ![Anki screen · 3dots](./images/3dots.jpg)
    - Select **Manage Note Types**.
-     ![Alt text](/images/managenotetype.jpg)
+     ![Anki screen · managenotetype](./images/managenotetype.jpg)
 
 2. **Edit the Custom Note Type**
    - Choose **`2000N3単語textbook`** → click **Edit Cards**.
-     ![Alt text](/images/edit.jpg)
+     ![Anki screen · edit](./images/edit.jpg)
    - The card editor will open.
 
 3. **Locate the Card Template**
    - In the editor, you’ll see **Card 1** and **Card 2**.
-     ![Alt text](/images/editback.jpg)
+     ![Anki screen · editback](./images/editback.jpg)
    - Select **Card 1**, then choose the **Back Template** tab (middle tab, next to “Styling / CSS”).
 
 4. **Insert Your API Key**
@@ -443,3 +443,7 @@ If you have questions or need an editable **CSV version** of the deck:
 ✨ *If you’d like, I can also generate the following for you:*
 - **`API_SETUP.md`** → A step-by-step guide (with screenshots) for generating a Gemini API key  
 - **`README_install.md`** → A beginner-friendly install guide for Anki users
+
+---
+
+[← Varad Naik · Project index](https://github.com/17vrdnyk)
